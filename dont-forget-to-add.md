@@ -1,0 +1,1 @@
+add some pathways, that proove skills, to the skill section
